@@ -1,0 +1,6 @@
+.sdk/
+.venv/
+build/
+.mplconfig/
+__pycache__/
+slurm-*.out

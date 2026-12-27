@@ -1,0 +1,4 @@
+matplotlib>=3.8
+numpy>=1.26
+impi-rt==2021.19.3; sys_platform == "win32"
+impi-devel==2021.19.3; sys_platform == "win32"

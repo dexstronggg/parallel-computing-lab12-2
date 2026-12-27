@@ -1,0 +1,8 @@
+MPI rank 0 of 2, OpenMP thread 0 of 4
+MPI rank 0 of 2, OpenMP thread 1 of 4
+MPI rank 0 of 2, OpenMP thread 2 of 4
+MPI rank 0 of 2, OpenMP thread 3 of 4
+MPI rank 1 of 2, OpenMP thread 0 of 4
+MPI rank 1 of 2, OpenMP thread 1 of 4
+MPI rank 1 of 2, OpenMP thread 2 of 4
+MPI rank 1 of 2, OpenMP thread 3 of 4
